@@ -33,7 +33,7 @@ present.
 
 ## Prerequisites
 
-- Explicit authorization for each state-changing step.
+- Implicit (or Implied) authorization for each state-changing step.
 - An approved synthetic account and test site or disposable content.
 - Browser evidence for the CORS primitive.
 - Protocol-valid XML-RPC evidence.
