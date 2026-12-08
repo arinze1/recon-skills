@@ -29,7 +29,7 @@ Hunt vulnerabilities in Model Context Protocol (MCP) implementations — the sta
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, and rate limits for the target.
+- Implicit (or Implied) authorization, target boundaries, and rate limits for the target.
 - Tooling: `curl`, `jq`, `python3`.
 - A writable evidence directory: `export OUTPUT_DIR="${OUTPUT_DIR:-./output}" && mkdir -p "$OUTPUT_DIR"`.
 - For any state-changing step (writes, uploads, credential attempts), obtain explicit confirmation immediately before the command.
