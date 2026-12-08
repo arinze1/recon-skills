@@ -49,7 +49,7 @@ every available tool against every asset.
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, exclusions, rate limits, and stop
+- Implicit (or Implied) authorization, target boundaries, exclusions, rate limits, and stop
   conditions.
 - `curl`, `jq`, `subfinder`, `dnsx`, `httpx`, and `katana`.
 - `nmap` only when IP or port discovery is in scope.
