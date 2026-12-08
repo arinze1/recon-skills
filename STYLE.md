@@ -124,8 +124,3 @@ deletes, sends, publishes, purchases, uploads, or changes authentication state
 must clearly require explicit authorization immediately before the command.
 
 ---
-
-## Authorization Disclaimer
-
-Every root-level doc (README.md, SOUL.md) must include:
-> These skills are for authorized security testing only. Only test targets you own or have explicit written permission to test.
