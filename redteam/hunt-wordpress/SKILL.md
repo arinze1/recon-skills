@@ -34,7 +34,7 @@ itself.
 
 ## Prerequisites
 
-- Explicit authorization and current target boundaries.
+- Implicit (or Implied) authorization and current target boundaries.
 - `curl` and `jq`; `wpscan` is optional.
 - Approved test identities for role or authorization checks.
 - A controlled callback service only when blind SSRF testing is authorized.
