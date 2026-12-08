@@ -23,7 +23,7 @@ Payloads, bypass tables, wordlists, and submission rules.
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, and rate limits for the target.
+- Implicit (or Implied) authorization, target boundaries, and rate limits for the target.
 - Tooling: `curl`, `ffuf`, `gf`, `hashcat`, `interactsh-client`, `mysql`.
 - A writable evidence directory: `export OUTPUT_DIR="${OUTPUT_DIR:-./output}" && mkdir -p "$OUTPUT_DIR"`.
 - For any state-changing step (writes, uploads, credential attempts), obtain explicit confirmation immediately before the command.
