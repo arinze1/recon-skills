@@ -21,7 +21,7 @@ Full pipeline: Recon -> Learn -> Hunt -> Validate -> Report. One skill for every
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, and rate limits for the target.
+- Implicit (or Implied) authorization, target boundaries, and rate limits for the target.
 - Tooling: `arjun`, `chaos`, `curl`, `dalfox`, `dnsx`, `ffuf`, `gau`, `gf`, `gh`, `httpx`.
 - A writable evidence directory: `export OUTPUT_DIR="${OUTPUT_DIR:-./output}" && mkdir -p "$OUTPUT_DIR"`.
 - For any state-changing step (writes, uploads, credential attempts), obtain explicit confirmation immediately before the command.
