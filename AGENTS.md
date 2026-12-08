@@ -3,9 +3,6 @@
 This repository contains portable offensive-security playbooks. It does not
 configure or document the runtime that consumes them.
 
-> These skills are for authorized security testing only. Only test targets you
-> own or have explicit written permission to test.
-
 ## Scope
 
 Add or maintain skills for:
