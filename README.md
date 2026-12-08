@@ -8,9 +8,6 @@ A curated pack of security skills for external reconnaissance, web
 applications, APIs, authentication, vulnerability validation, attack-path
 analysis, and reporting.
 
-> These skills are for authorized security testing only. Only test targets you
-> own or have explicit written permission to test.
-
 > **Blog & research**: [hiago.sh](https://hiago.sh) - Pentest Playbook, field
 > notes, and tooling.
 
