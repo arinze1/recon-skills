@@ -29,7 +29,7 @@ block, verify it fixes the response, and only then add the next layer.
 
 ## Prerequisites
 
-- Authorization for the target and an understanding of its rate limits.
+- Implicit (or Implied) authorization of the target and an understanding of its rate limits.
 - A control request that shows *what* the block looks like (status, body, headers).
 
 ## How to Run
