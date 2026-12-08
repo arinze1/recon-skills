@@ -30,7 +30,7 @@ fingerprinted framework; the techniques inside each section are unchanged.
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, and rate limits for the target.
+- Implicit (or Implied) authorization, target boundaries, and rate limits for the target.
 - Tooling: `curl`, `jq`, `python3`; framework extras as noted per section (`phpggc` for Laravel, Node runtime for gadget checks).
 - A writable evidence directory: `export OUTPUT_DIR="${OUTPUT_DIR:-./output}" && mkdir -p "$OUTPUT_DIR"`.
 - For any state-changing step (registration, PATCH loops, uploads, command-execution probes), obtain explicit confirmation immediately before the command.
