@@ -40,7 +40,7 @@ recon-skills/
 Clone the repository and locate the skills that match the observed surface:
 
 ```bash
-git clone https://github.com/uphiago/recon-skills.git
+git clone https://github.com/arinze1/recon-skills
 cd recon-skills
 
 find . -name SKILL.md -print | sort
