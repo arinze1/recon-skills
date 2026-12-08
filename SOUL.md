@@ -3,9 +3,6 @@
 This library turns offensive-security knowledge into portable, reviewable, and
 repeatable procedures.
 
-> These skills are for authorized security testing only. Only test targets you
-> own or have explicit written permission to test.
-
 ## Scope Before Technique
 
 Authorization, target boundaries, permitted test classes, rate limits, and stop
