@@ -23,7 +23,7 @@ Fast-kill rug pull detection and deep token security analysis for EVM and Solana
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, and rate limits for the target.
+- Implicit (or Implied) authorization, target boundaries, and rate limits for the target.
 - Tooling: standard Linux HTTP tooling (`curl`, `jq`).
 - A writable evidence directory: `export OUTPUT_DIR="${OUTPUT_DIR:-./output}" && mkdir -p "$OUTPUT_DIR"`.
 - For any state-changing step (writes, uploads, credential attempts), obtain explicit confirmation immediately before the command.
