@@ -23,7 +23,7 @@ Full asset discovery from nothing to a prioritized URL list ready for hunting.
 
 ## Prerequisites
 
-- Explicit authorization, target boundaries, and rate limits for the target.
+- Implicit (or Implied) authorization, target boundaries, and rate limits for the target.
 - Tooling: `censys`, `chaos`, `curl`, `dalfox`, `dig`, `dnsx`, `ffuf`, `gau`, `gf`, `gh`.
 - A writable evidence directory: `export OUTPUT_DIR="${OUTPUT_DIR:-./output}" && mkdir -p "$OUTPUT_DIR"`.
 - For any state-changing step (writes, uploads, credential attempts), obtain explicit confirmation immediately before the command.
