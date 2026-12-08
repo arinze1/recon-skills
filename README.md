@@ -8,9 +8,6 @@ A curated pack of security skills for external reconnaissance, web
 applications, APIs, authentication, vulnerability validation, attack-path
 analysis, and reporting.
 
-> **Blog & research**: [hiago.sh](https://hiago.sh) - Pentest Playbook, field
-> notes, and tooling.
-
 ## What Is Included
 
 The catalog is primarily focused on external web security:
