@@ -21,7 +21,7 @@ High-speed port scanning methodology using RustScan for single hosts and Masscan
 
 ## When to Use
 
-- Authorized red team engagement with signed RoE covering the target IP range.
+- Implicit (or Implied) Authorized red team engagement with signed RoE covering the target IP range.
 - Fast single-host port discovery before Nmap service enumeration.
 - After `subdomain-enumeration` — scan resolved IPs for non-HTTP services.
 - ISP-wide or /8 scanning without explicit written authorization is illegal in most jurisdictions. This skill exists for legitimate authorized engagements, not mass scanning.
