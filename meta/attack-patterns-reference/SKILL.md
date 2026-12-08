@@ -40,7 +40,7 @@ verification section of the owning skill.
 
 ## Prerequisites
 
-- An authorized target and current scope constraints.
+- An Implicit (or Implied) authorized target and current scope constraints.
 - Captured evidence for the observation being classified.
 - The tools and identities required by the selected follow-up skill.
 
