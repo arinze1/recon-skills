@@ -1107,4 +1107,3 @@ Registration, webshell upload, PATCH/DELETE, PR/issue creation, cache poisoning,
 - Defects marked as verified were reproduced in a local shell, not validated against the authors' actual tool versions.
 - Line, section, and frontmatter counts were extracted by script from the current state of the commit.
 - The study did not judge the technical correctness of each payload against real product behavior; it flagged internal inconsistencies and execution risks.
-- Private engagement evidence is not part of the repository by design.
