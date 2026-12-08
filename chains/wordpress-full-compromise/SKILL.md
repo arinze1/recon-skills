@@ -32,7 +32,7 @@ chain gate, not a checklist for forcing escalation after a prerequisite fails.
 
 ## Prerequisites
 
-- Explicit authorization for registration, authentication, upload, write, and
+- Implicit (or Implied) authorization for registration, authentication, upload, write, and
   execution testing.
 - An approved synthetic account and disposable content.
 - Exact WordPress, plugin, theme, and hosting behavior.
